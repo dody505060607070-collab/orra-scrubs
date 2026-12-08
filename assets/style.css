@@ -413,7 +413,7 @@ form.co{display:grid;gap:12px}
   .h2-title{top:118px}
   .h2-title span{font-size:clamp(38px,12.5vw,110px)}
   .h2-ecg{top:auto;bottom:38%;height:70px}
-  .h2-crew{width:96vw;max-width:none;margin:150px 2vw 0 0;align-self:flex-start}
+  .h2-crew{width:96vw;max-width:none;margin:150px auto 0;align-self:center}
   .h2-kicker{display:none}
   .h2-title{top:96px}
   .hc{padding:6px 10px 6px 6px}.hc span{display:none}
