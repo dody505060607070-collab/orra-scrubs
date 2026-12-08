@@ -411,7 +411,7 @@ form.co{display:grid;gap:12px}
   .hero2{height:auto;min-height:0;max-height:none;padding-top:86px}
   .h2-crew{height:auto}
   .h2-title{top:118px}
-  .h2-title span{font-size:clamp(44px,15vw,110px)}
+  .h2-title span{font-size:clamp(38px,12.5vw,110px)}
   .h2-ecg{top:auto;bottom:38%;height:70px}
   .h2-crew{width:112vw;margin:56px -6vw 0}
   .hc{padding:6px 10px 6px 6px}.hc span{display:none}
@@ -462,3 +462,32 @@ form.co{display:grid;gap:12px}
   .hc{padding:4px 9px 4px 5px;gap:6px}.hc i{width:12px;height:12px}.hc b{font-size:10px}
 }
 body[data-page=product] .hd,body[data-page=checkout] .hd{background:rgba(7,19,43,.95)}
+
+/* ===== short home on phones: straight to the products ===== */
+@media (max-width:760px){
+  body[data-page=index] .m-hide{display:none}
+  body[data-page=index] section{padding-block:40px}
+  body[data-page=index] .sec-hd{margin-bottom:18px}
+  body[data-page=index] .sec-hd h2{font-size:26px}
+  .h2-bar p{display:none}
+  .h2-bar{padding-block:14px 18px}
+  .h2-crew{margin-top:40px}
+  /* best sellers: one swipeable row instead of a tall grid */
+  .m-rail{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(-1*var(--pad));padding:0 var(--pad) 6px;scrollbar-width:none}
+  .m-rail::-webkit-scrollbar{display:none}
+  .m-rail .card{flex:0 0 62%;scroll-snap-align:start}
+  .cats{padding-top:0!important}
+  .cats-grid{grid-template-columns:repeat(3,1fr)!important;gap:8px}
+  .cats-grid .cat{aspect-ratio:3/4!important;grid-column:auto!important;border-radius:14px}
+  .cat span{inset:auto 6px 6px 6px;padding:6px 8px;border-radius:10px}
+  .cat b{font-size:14px}.cat small{display:none}
+  body[data-page=index] .offers-grid{gap:12px}
+  body[data-page=index] .offer{min-height:260px;padding:20px}
+  body[data-page=index] .offer h3{font-size:28px}
+  body[data-page=index] .give{padding:18px;gap:10px}
+  body[data-page=index] .give p{font-size:13.5px}
+  .ft-ecg{height:50px}
+  .ft-in{gap:12px}
+  .ft-logo img{width:84px;height:84px}
+  .ft-bot{margin-top:14px}
+}
