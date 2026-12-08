@@ -315,10 +315,13 @@ form.co{display:grid;gap:12px}
 .h2-crew{position:relative;z-index:2;margin:auto auto 0;height:min(calc(100svh - 230px),640px);max-width:92vw;aspect-ratio:731/763;opacity:0;transform:translateY(30px);animation:rise 1.1s var(--ease) .25s forwards}
 .h2-crew img{width:100%;height:100%;object-fit:contain;object-position:bottom;filter:drop-shadow(0 -2px 18px rgba(39,194,194,.18))}
 .h2-crew::after{content:"";position:absolute;left:8%;right:8%;bottom:-2%;height:12%;background:radial-gradient(50% 50% at 50% 50%,rgba(0,0,0,.55),transparent 70%);z-index:-1}
-.h2-colors{direction:ltr;position:absolute;z-index:3;left:0;right:0;bottom:120px;display:flex;justify-content:center;gap:min(190px,15vw);pointer-events:none}
+.h2-colors{direction:ltr;position:absolute;z-index:3;left:0;right:0;bottom:30%;height:0;pointer-events:none}
+.h2-colors .hc{position:absolute;translate:-50% 0}
+.h2-colors .hc:nth-child(1){left:19%}.h2-colors .hc:nth-child(2){left:50%}.h2-colors .hc:nth-child(3){left:81%}
+.h2-colors .hc:hover{transform:translateY(-2px)}
 .hc{pointer-events:auto;display:flex;align-items:center;gap:8px;background:rgba(7,19,43,.55);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.15);border-radius:999px;padding:6px 12px 6px 8px;font-size:12.5px;transition:background .2s,transform .2s var(--ease)}
 .hc:hover{background:rgba(39,194,194,.25);transform:translateY(-2px)}
-.hc i{width:16px;height:16px;border-radius:50%;border:2px solid #fff}
+.hc i{width:16px;height:16px;border-radius:50%;box-shadow:0 0 0 2px rgba(255,255,255,.9)}
 .hc b{font-size:11px;letter-spacing:.08em}
 .hc span{color:rgba(255,255,255,.7)}
 .h2-bar{position:relative;z-index:3;display:flex;align-items:center;justify-content:space-between;gap:20px;padding-block:22px;margin-top:-1px;border-top:1px solid rgba(255,255,255,.12);background:linear-gradient(0deg,var(--ink) 40%,transparent)}
@@ -411,7 +414,6 @@ form.co{display:grid;gap:12px}
   .h2-title span{font-size:clamp(44px,15vw,110px)}
   .h2-ecg{top:auto;bottom:38%;height:70px}
   .h2-crew{width:112vw;margin:56px -6vw 0}
-  .h2-colors{position:relative;bottom:auto;gap:8px;margin-top:-8px;padding-block:14px 4px;justify-content:space-between}
   .hc{padding:6px 10px 6px 6px}.hc span{display:none}
   .h2-bar{flex-direction:column;align-items:stretch;text-align:right;border-top:0}
   .h2-cta .btn{flex:1}
@@ -433,3 +435,30 @@ form.co{display:grid;gap:12px}
   .phero{padding:120px 0 40px}
 }
 @media (max-width:560px){.row2{grid-template-columns:1fr}.cats-grid{grid-template-columns:1fr 1fr}.cats-grid .cat:last-child{grid-column:1/-1;aspect-ratio:16/10}}
+
+/* footer v3: centred and quiet */
+.ft{position:relative;background:var(--ink);color:rgba(255,255,255,.7);padding:0 0 28px;overflow:hidden}
+.ft-ecg{display:block;width:100%;height:80px}
+.ft-ecg path{fill:none;stroke:var(--teal);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;opacity:.8}
+.ft-in{display:flex;flex-direction:column;align-items:center;text-align:center;gap:18px;padding-top:6px}
+.ft-logo img{width:120px;height:120px;border-radius:50%;box-shadow:0 0 0 1px rgba(39,194,194,.35),0 20px 60px -20px rgba(39,194,194,.45)}
+.ft-line{font-family:var(--en);font-weight:700;font-size:15px;color:#fff;direction:ltr;letter-spacing:.01em}
+.ft-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 28px;font-size:15px}
+.ft-nav a:hover{color:#fff}
+.ft .soc{margin-top:2px}
+.ft .soc a:hover{background:rgba(255,255,255,.08)}
+.ft-bot{width:100%;margin-top:26px;padding-top:18px;border-top:1px solid rgba(255,255,255,.08);display:flex;justify-content:space-between;gap:12px;font-size:12.5px;color:rgba(255,255,255,.45)}
+.ft-bot a{color:rgba(255,255,255,.6)}
+.ft-bot a:hover{color:var(--teal)}
+
+/* masked word reveal */
+.w{display:inline-block;overflow:hidden;vertical-align:bottom;padding-bottom:.08em;margin-bottom:-.08em}
+.w>span{display:inline-block}
+.sec-hd h2{line-height:1.3}
+@media (max-width:560px){.ft-nav{gap:8px 20px;font-size:14.5px}.ft-bot{flex-direction:column;align-items:center}}
+@media (max-width:860px){
+  .h2-colors{bottom:26%}
+  .h2-colors .hc:nth-child(1){left:25%}.h2-colors .hc:nth-child(3){left:75%}
+  .hc{padding:4px 9px 4px 5px;gap:6px}.hc i{width:12px;height:12px}.hc b{font-size:10px}
+}
+body[data-page=product] .hd,body[data-page=checkout] .hd{background:rgba(7,19,43,.95)}
