@@ -413,7 +413,9 @@ form.co{display:grid;gap:12px}
   .h2-title{top:118px}
   .h2-title span{font-size:clamp(38px,12.5vw,110px)}
   .h2-ecg{top:auto;bottom:38%;height:70px}
-  .h2-crew{width:112vw;margin:56px -6vw 0}
+  .h2-crew{width:96vw;max-width:none;margin:150px 2vw 0 0;align-self:flex-start}
+  .h2-kicker{display:none}
+  .h2-title{top:96px}
   .hc{padding:6px 10px 6px 6px}.hc span{display:none}
   .h2-bar{flex-direction:column;align-items:stretch;text-align:right;border-top:0}
   .h2-cta .btn{flex:1}
@@ -471,7 +473,7 @@ body[data-page=product] .hd,body[data-page=checkout] .hd{background:rgba(7,19,43
   body[data-page=index] .sec-hd h2{font-size:26px}
   .h2-bar p{display:none}
   .h2-bar{padding-block:14px 18px}
-  .h2-crew{margin-top:40px}
+  .h2-crew{margin-top:120px}
   /* best sellers: one swipeable row instead of a tall grid */
   .m-rail{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(-1*var(--pad));padding:0 var(--pad) 6px;scrollbar-width:none}
   .m-rail::-webkit-scrollbar{display:none}
